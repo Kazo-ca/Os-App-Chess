@@ -2,6 +2,11 @@
   "appId": "ca.kazo.chess",
   "versions": [
     {
+      "version": "1.1.6-beta.1",
+      "path": "1.1.6-beta.1/ca.kazo.chess-1.1.6-beta.1.kazoapp",
+      "sha256": "951c58c97d3dbbb58958260ea52d69d78a84d0aebe6306da8df5e21ea2fe75d7"
+    },
+    {
       "version": "1.1.5",
       "path": "1.1.5/ca.kazo.chess-1.1.5.kazoapp",
       "sha256": "99d073bb447b1a406645f3c4a251a08e7cbf431ad6c41710c6e9be0badb48ad7"
